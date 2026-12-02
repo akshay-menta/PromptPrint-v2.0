@@ -243,7 +243,7 @@ This repository contains an alpha-stage collaborative prototype.
 
 ## Team and Attribution
 
-PromptPrint was developed as a collaborative Sundai Club project by Age Van Der Mei, Venkata Krishna Garapati, Michael Fekadu Shewarega, and Sai Akshay Menta.
+PromptPrint was developed as a collaborative Sundai Club project by Sai Akshay Menta, Age Van Der Mei, Venkata Krishna Garapati and Michael Fekadu Shewarega.
 
 This repository is Sai Akshay Menta's fork of the [original project](https://github.com/AvdMei/PromptPrint-v2.0), preserving the team's shared prototype. The project reflects our exploration of agent-based decision making, efficient inference, and transparent AI systems.
 
